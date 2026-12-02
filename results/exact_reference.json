@@ -1,0 +1,40 @@
+{
+  "note": "Synthetic reference values computed by exact enumeration; NOT official ADB numbers.",
+  "values": {
+    "base": {
+      "expected_loss": 10.255218543289597,
+      "joint_attachment": 0.12005598512467103,
+      "exceedance": 0.00529196672309242,
+      "stop_loss": 0.1828155537977354,
+      "both_exhausted": 6.800445874653542e-05
+    },
+    "independent": {
+      "expected_loss": 8.0644888,
+      "joint_attachment": 0.0556312226857984,
+      "exceedance": 0.0007618467541663134,
+      "stop_loss": 0.010781879908420276,
+      "both_exhausted": 9.447914649747456e-07
+    },
+    "common_shock": {
+      "expected_loss": 14.24157913473919,
+      "joint_attachment": 0.22346617942862845,
+      "exceedance": 0.014983497736843434,
+      "stop_loss": 0.53537921241268,
+      "both_exhausted": 0.0002008457917958905
+    },
+    "rain_stress": {
+      "expected_loss": 11.839218543289594,
+      "joint_attachment": 0.1533762309740487,
+      "exceedance": 0.00535567780842503,
+      "stop_loss": 0.19151668385359608,
+      "both_exhausted": 0.00014713207577972257
+    },
+    "rain_cover": {
+      "expected_loss": 10.991218543289598,
+      "joint_attachment": 0.15560927865498733,
+      "exceedance": 0.0053826521375500164,
+      "stop_loss": 0.18735377898382122,
+      "both_exhausted": 0.00023345311254319948
+    }
+  }
+}
